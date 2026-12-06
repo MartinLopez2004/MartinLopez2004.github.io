@@ -1,0 +1,19 @@
+
+# Usability Testing Results
+
+Tester: sister
+# Tasks Performed
+1. Navigate through the website sections.
+2. Locate the Skills table.
+3. View the Projects section.
+4. Test the dark/light mode toggle.
+5. Submit the Contact form.
+
+# Observation 1
+found that the navigation bar only popping up when at the top could be annoying. 
+# Observation 2
+found that when switched to light mode the nav bar elements would stay white and become invisible.
+
+# Improvement Made or Planned
+will immediately make it so the nav elements change color to be visible in light mode 
+and will try to make the nav bar be somewhat visible at all times or at least when you scroll up slightly .

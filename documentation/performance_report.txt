@@ -1,0 +1,16 @@
+
+I used Google Lighthouse to evaluate my personal portfolio website. My initial Lighthouse audit produced the following scores:
+
+- Performance: 100
+- Accessibility: 96
+- Best Practices: 96
+- SEO: 90
+
+The results showed that my website loads quickly and performs well overall. Lighthouse also identified some areas for improvement, including color contrast, browser console errors, and a missing meta description.
+
+
+During my Lighthouse performance audit, I identified render-blocking requests as a potential performance issue. Lighthouse estimated that addressing these requests could save approximately 30 milliseconds.
+
+To improve loading behavior, I kept my external JavaScript file (`script.js`) at the bottom of my HTML document, immediately before the closing body tag. This allows the browser to process the main HTML content before executing the JavaScript. I also kept my website's HTML, CSS, and JavaScript files relatively small to reduce unnecessary resource loading.
+
+This optimization helps improve the loading experience of my portfolio website.
