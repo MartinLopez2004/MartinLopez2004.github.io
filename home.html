@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Martin Lopez Portfolio</title>
+    <meta name="description" content="Web portfolio of Martin Lopez, an Information Technology student at Florida International University. Showcasing skills, projects, and contact information." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header>
+<nav class="navbar">
+    <div class="logo">My Portfolio</div>
+
+    <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        ☰ Menu
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button id="theme-toggle" type="button">
+        Switch to Light Mode
+    </button>
+</nav>
+    </header>
+
+    <main id="main-content">
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="hero-subtitle">INFORMATION TECHNOLOGY STUDENT</p>
+
+        <h1>Hello, I'm Martin Lopez.</h1>
+
+        <h2>Third year student at FIU</h2>
+
+        <p>
+          I am a third-year college student studying Information Technology at
+          FIU. I am interested in technology, programming, and learning new
+          things. My goal is to develop my technical skills and pursue a career
+          in database administration.
+        </p>
+
+        <a href="#projects" class="hero-button">View My Projects</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-content">
+        <h1>About Me</h1>
+
+        <p>
+          I am a third-year college student at Florida International University
+          (FIU), pursuing a degree in Information Technology. I have a strong
+          interest in technology, programming, and learning how different
+          systems work.
+        </p>
+
+        <p>
+          Throughout my college experience, I have been developing my technical
+          skills through coursework and hands-on projects. I enjoy exploring
+          programming languages, working with databases, and understanding how
+          technology can solve everyday problems.
+        </p>
+
+        <p>
+          My future career goal is to become a Database Administrator. I hope to
+          continue expanding my knowledge of database management, SQL, and
+          information systems as I prepare for my professional career.
+        </p>
+
+        <div class="about-card">
+          <h2>Education</h2>
+          <h3>Florida International University</h3>
+          <p>Major: Information Technology</p>
+          <p>Academic Level: Third-Year College Student</p>
+          <p>Career Goal: Database Administrator</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="section-content">
+        <h1>My Skills</h1>
+        <p>
+          Here are some of the technical skills I have been developing through
+          my coursework and projects.
+        </p>
+
+        <table class="skills-table">
+          <thead>
+            <tr>
+              <th>Skill</th>
+              <th>Category</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Python</td>
+              <td>Programming</td>
+              <td>Writing programs and developing applications.</td>
+            </tr>
+            <tr>
+              <td>Java</td>
+              <td>Programming</td>
+              <td>Understanding object-oriented programming.</td>
+            </tr>
+            <tr>
+              <td>SQL</td>
+              <td>Database</td>
+              <td>Creating and managing database queries.</td>
+            </tr>
+            <tr>
+              <td>MySQL</td>
+              <td>Database</td>
+              <td>Working with relational databases.</td>
+            </tr>
+            <tr>
+              <td>HTML and CSS</td>
+              <td>Web Development</td>
+              <td>Building and styling web pages.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="section-content">
+        <h1>My Projects</h1>
+        <p>
+          Here are some projects that demonstrate my technical skills and
+          learning experience.
+        </p>
+
+        <div id="project-gallery" class="project-gallery">
+       
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="section-content">
+        <h1>Contact Me</h1>
+        <p>Have a question or want to connect? Send me a message!</p>
+
+        <form id="contact-form" novalidate>
+          <label for="name">Full Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            minlength="2"
+            maxlength="50"
+          />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="phone">Phone Number:</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            pattern="[0-9]{10}"
+            placeholder="10-digit phone number"
+          />
+
+          <label for="reason">Reason for Contact:</label>
+          <select id="reason" name="reason" required>
+            <option value="">Select a reason</option>
+            <option value="question">General Question</option>
+            <option value="project">Project Opportunity</option>
+            <option value="networking">Networking</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="contact-date">Preferred Contact Date:</label>
+          <input type="date" id="contact-date" name="contact-date" />
+
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            maxlength="500"
+          ></textarea>
+
+          <button type="submit">Send Message</button>
+
+          <p id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    </main>
+
+    
+    <script src="script.js"></script>
+  </body>
+</html>
